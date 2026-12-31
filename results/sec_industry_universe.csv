@@ -1,0 +1,153 @@
+ticker,cik,name,sic,sicDescription,industry
+F,0000037996,FORD MOTOR CO,3711,Motor Vehicles & Passenger Car Bodies,Durbl
+GM,0001467858,General Motors Co,3711,Motor Vehicles & Passenger Car Bodies,Durbl
+TSLA,0001318605,"Tesla, Inc.",3711,Motor Vehicles & Passenger Car Bodies,Durbl
+WHR,0000106640,WHIRLPOOL CORP /DE/,3630,Household Appliances,Durbl
+COP,0001163165,CONOCOPHILLIPS,2911,Petroleum Refining,Enrgy
+CVX,0000093410,CHEVRON CORP,2911,Petroleum Refining,Enrgy
+DVN,0001090012,DEVON ENERGY CORP/DE,1311,Crude Petroleum & Natural Gas,Enrgy
+EOG,0000821189,EOG RESOURCES INC,1311,Crude Petroleum & Natural Gas,Enrgy
+FANG,0001539838,"Diamondback Energy, Inc.",1311,Crude Petroleum & Natural Gas,Enrgy
+HAL,0000045012,HALLIBURTON CO,1389,"Oil & Gas Field Services, NEC",Enrgy
+MPC,0001510295,Marathon Petroleum Corp,2911,Petroleum Refining,Enrgy
+OXY,0000797468,OCCIDENTAL PETROLEUM CORP /DE/,1311,Crude Petroleum & Natural Gas,Enrgy
+PSX,0001534701,Phillips 66,2911,Petroleum Refining,Enrgy
+SLB,0000087347,SLB LIMITED/NV,1389,"Oil & Gas Field Services, NEC",Enrgy
+VLO,0001035002,VALERO ENERGY CORP/TX,2911,Petroleum Refining,Enrgy
+AAPL,0000320193,Apple Inc.,3571,Electronic Computers,HiTec
+ADBE,0000796343,ADOBE INC.,7372,Services-Prepackaged Software,HiTec
+ADI,0000006281,ANALOG DEVICES INC,3674,Semiconductors & Related Devices,HiTec
+AMAT,0000006951,APPLIED MATERIALS INC /DE,3674,Semiconductors & Related Devices,HiTec
+AMD,0000002488,ADVANCED MICRO DEVICES INC,3674,Semiconductors & Related Devices,HiTec
+AVGO,0001730168,Broadcom Inc.,3674,Semiconductors & Related Devices,HiTec
+CDNS,0000813672,CADENCE DESIGN SYSTEMS INC,7372,Services-Prepackaged Software,HiTec
+CRM,0001108524,"Salesforce, Inc.",7372,Services-Prepackaged Software,HiTec
+CSCO,0000858877,"CISCO SYSTEMS, INC.",3576,Computer Communications Equipment,HiTec
+DHR,0000313616,DANAHER CORP /DE/,3823,"Industrial Instruments For Measurement, Display, and Control",HiTec
+IBM,0000051143,INTERNATIONAL BUSINESS MACHINES CORP,3570,Computer & office Equipment,HiTec
+INTC,0000050863,INTEL CORP,3674,Semiconductors & Related Devices,HiTec
+INTU,0000896878,INTUIT INC.,7372,Services-Prepackaged Software,HiTec
+KLAC,0000319201,KLA CORP,3827,Optical Instruments & Lenses,HiTec
+MSFT,0000789019,MICROSOFT CORP,7372,Services-Prepackaged Software,HiTec
+MU,0000723125,MICRON TECHNOLOGY INC,3674,Semiconductors & Related Devices,HiTec
+NOC,0001133421,NORTHROP GRUMMAN CORP /DE/,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",HiTec
+NOW,0001373715,"ServiceNow, Inc.",7372,Services-Prepackaged Software,HiTec
+NVDA,0001045810,NVIDIA CORP,3674,Semiconductors & Related Devices,HiTec
+ORCL,0001341439,ORACLE CORP,7372,Services-Prepackaged Software,HiTec
+PANW,0001327567,Palo Alto Networks Inc,3577,"Computer Peripheral Equipment, NEC",HiTec
+QCOM,0000804328,QUALCOMM INC/DE,3663,Radio & Tv Broadcasting & Communications Equipment,HiTec
+SNPS,0000883241,SYNOPSYS INC,7372,Services-Prepackaged Software,HiTec
+SWKS,0000004127,"SKYWORKS SOLUTIONS, INC.",3674,Semiconductors & Related Devices,HiTec
+TMO,0000097745,THERMO FISHER SCIENTIFIC INC.,3829,"Measuring & Controlling Devices, NEC",HiTec
+TXN,0000097476,TEXAS INSTRUMENTS INC,3674,Semiconductors & Related Devices,HiTec
+ABBV,0001551152,AbbVie Inc.,2834,Pharmaceutical Preparations,Hlth
+ABT,0000001800,ABBOTT LABORATORIES,2834,Pharmaceutical Preparations,Hlth
+AMGN,0000318154,AMGEN INC,2836,"Biological Products, (No Diagnostic Substances)",Hlth
+BMY,0000014272,BRISTOL MYERS SQUIBB CO,2834,Pharmaceutical Preparations,Hlth
+GILD,0000882095,"GILEAD SCIENCES, INC.",2836,"Biological Products, (No Diagnostic Substances)",Hlth
+ISRG,0001035267,INTUITIVE SURGICAL INC,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",Hlth
+JNJ,0000200406,JOHNSON & JOHNSON,2834,Pharmaceutical Preparations,Hlth
+LLY,0000059478,ELI LILLY & Co,2834,Pharmaceutical Preparations,Hlth
+MDT,0001613103,Medtronic plc,3845,Electromedical & Electrotherapeutic Apparatus,Hlth
+MRK,0000310158,"Merck & Co., Inc.",2834,Pharmaceutical Preparations,Hlth
+PFE,0000078003,PFIZER INC,2834,Pharmaceutical Preparations,Hlth
+BA,0000012927,BOEING CO,3721,Aircraft,Manuf
+BKR,0001701605,Baker Hughes Co,3533,Oil & Gas Field Machinery & Equipment,Manuf
+CAT,0000018230,CATERPILLAR INC,3531,Construction Machinery & Equip,Manuf
+CL,0000021665,COLGATE PALMOLIVE CO,2844,"Perfumes, Cosmetics & Other Toilet Preparations",Manuf
+DE,0000315189,DEERE & CO,3523,Farm Machinery & Equipment,Manuf
+DOV,0000029905,DOVER Corp,3530,"Construction, Mining & Materials Handling Machinery & Equip",Manuf
+EMR,0000032604,EMERSON ELECTRIC CO,3600,Electronic & Other Electrical Equipment (No Computer Equip),Manuf
+ETN,0001551182,Eaton Corp plc,3590,Misc Industrial & Commercial Machinery & Equipment,Manuf
+GD,0000040533,GENERAL DYNAMICS CORP,3730,Ship & Boat Building & Repairing,Manuf
+GE,0000040545,GENERAL ELECTRIC CO,3600,Electronic & Other Electrical Equipment (No Computer Equip),Manuf
+HII,0001501585,"HUNTINGTON INGALLS INDUSTRIES, INC.",3730,Ship & Boat Building & Repairing,Manuf
+HON,0000773840,HONEYWELL INTERNATIONAL INC,3724,Aircraft Engines & Engine Parts,Manuf
+ITW,0000049826,ILLINOIS TOOL WORKS INC,3560,General Industrial Machinery & Equipment,Manuf
+KMB,0000055785,KIMBERLY CLARK CORP,2670,Converted Paper & Paperboard Prods (No Contaners/Boxes),Manuf
+LMT,0000936468,LOCKHEED MARTIN CORP,3760,Guided Missiles & Space Vehicles & Parts,Manuf
+LRCX,0000707549,LAM RESEARCH CORP,3559,"Special Industry Machinery, NEC",Manuf
+NKE,0000320187,"NIKE, Inc.",3021,Rubber & Plastics Footwear,Manuf
+PG,0000080424,PROCTER & GAMBLE Co,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",Manuf
+PH,0000076334,Parker-Hannifin Corp,3490,Miscellaneous Fabricated Metal Products,Manuf
+RTX,0000101829,RTX Corp,3724,Aircraft Engines & Engine Parts,Manuf
+SWK,0000093556,"STANLEY BLACK & DECKER, INC.",3420,"Cutlery, Handtools & General Hardware",Manuf
+GIS,0000040704,GENERAL MILLS INC,2040,Grain Mill Products,NoDur
+HAS,0000046080,"HASBRO, INC.",3944,"Games, Toys & Children's Vehicles (No Dolls & Bicycles)",NoDur
+HRL,0000048465,HORMEL FOODS CORP /DE/,2011,Meat Packing Plants,NoDur
+HSY,0000047111,HERSHEY CO,2060,Sugar & Confectionery Products,NoDur
+KDP,0001418135,Keurig Dr Pepper Inc.,2080,Beverages,NoDur
+KO,0000021344,COCA COLA CO,2080,Beverages,NoDur
+LEVI,0000094845,LEVI STRAUSS & CO,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,NoDur
+MAT,0000063276,MATTEL INC /DE/,3942,Dolls & Stuffed Toys,NoDur
+MDLZ,0001103982,"Mondelez International, Inc.",2000,Food and Kindred Products,NoDur
+MO,0000764180,"ALTRIA GROUP, INC.",2111,Cigarettes,NoDur
+PEP,0000077476,PEPSICO INC,2080,Beverages,NoDur
+PM,0001413329,Philip Morris International Inc.,2111,Cigarettes,NoDur
+SJM,0000091419,J M SMUCKER Co,2033,"Canned, Fruits, Veg, Preserves, Jams & Jellies",NoDur
+STZ,0000016918,"CONSTELLATION BRANDS, INC.",2080,Beverages,NoDur
+VFC,0000103379,V F CORP,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",NoDur
+AXP,0000004962,AMERICAN EXPRESS CO,6199,Finance Services,Other
+BAC,0000070858,BANK OF AMERICA CORP /DE/,6021,National Commercial Banks,Other
+BLK,0002012383,"BlackRock, Inc.",6211,"Security Brokers, Dealers & Flotation Companies",Other
+C,0000831001,CITIGROUP INC,6021,National Commercial Banks,Other
+CCL,0000815097,Carnival Corp Ltd.,4400,Water Transportation,Other
+CI,0001739940,Cigna Group,6324,Hospital & Medical Service Plans,Other
+DAL,0000027904,"DELTA AIR LINES, INC.",4512,"Air Transportation, Scheduled",Other
+DIS,0001744489,Walt Disney Co,7990,Services-Miscellaneous Amusement & Recreation,Other
+HLT,0001585689,Hilton Worldwide Holdings Inc.,7011,Hotels & Motels,Other
+JPM,0000019617,JPMORGAN CHASE & CO,6021,National Commercial Banks,Other
+MA,0001141391,Mastercard Inc,7389,"Services-Business Services, NEC",Other
+MAR,0001048286,MARRIOTT INTERNATIONAL INC /MD/,7011,Hotels & Motels,Other
+MS,0000895421,MORGAN STANLEY,6211,"Security Brokers, Dealers & Flotation Companies",Other
+RCL,0000884887,ROYAL CARIBBEAN CRUISES LTD,4400,Water Transportation,Other
+SCHW,0000316709,SCHWAB CHARLES CORP,6211,"Security Brokers, Dealers & Flotation Companies",Other
+SPGI,0000064040,S&P Global Inc.,7320,"Services-Consumer Credit Reporting, Collection Agencies",Other
+UAL,0000100517,"United Airlines Holdings, Inc.",4512,"Air Transportation, Scheduled",Other
+UNH,0000731766,UNITEDHEALTH GROUP INC,6324,Hospital & Medical Service Plans,Other
+UNP,0000100885,UNION PACIFIC CORP,4011,"Railroads, Line-Haul Operating",Other
+UPS,0001090727,UNITED PARCEL SERVICE INC,4210,Trucking & Courier Services (No Air),Other
+V,0001403161,VISA INC.,7389,"Services-Business Services, NEC",Other
+WFC,0000072971,WELLS FARGO & COMPANY/MN,6021,National Commercial Banks,Other
+AMZN,0001018724,AMAZON COM INC,5961,Retail-Catalog & Mail-Order Houses,Shops
+AZO,0000866787,AUTOZONE INC,5531,Retail-Auto & Home Supply Stores,Shops
+BBY,0000764478,BEST BUY CO INC,5731,"Retail-Radio, Tv & Consumer Electronics Stores",Shops
+CMG,0001058090,CHIPOTLE MEXICAN GRILL INC,5812,Retail-Eating  Places,Shops
+COST,0000909832,COSTCO WHOLESALE CORP /NEW,5331,Retail-Variety Stores,Shops
+CVS,0000064803,CVS HEALTH Corp,5912,Retail-Drug Stores and Proprietary Stores,Shops
+DG,0000029534,DOLLAR GENERAL CORP,5331,Retail-Variety Stores,Shops
+DLTR,0000935703,"DOLLAR TREE, INC.",5331,Retail-Variety Stores,Shops
+GPC,0000040987,GENUINE PARTS CO,5013,Wholesale-Motor Vehicle Supplies & New Parts,Shops
+HD,0000354950,"HOME DEPOT, INC.",5211,Retail-Lumber & Other Building Materials Dealers,Shops
+KR,0000056873,KROGER CO,5411,Retail-Grocery Stores,Shops
+LOW,0000060667,LOWES COMPANIES INC,5211,Retail-Lumber & Other Building Materials Dealers,Shops
+MCD,0000063908,MCDONALDS CORP,5812,Retail-Eating  Places,Shops
+ORLY,0000898173,O REILLY AUTOMOTIVE INC,5531,Retail-Auto & Home Supply Stores,Shops
+ROST,0000745732,"ROSS STORES, INC.",5651,Retail-Family Clothing Stores,Shops
+SBUX,0000829224,STARBUCKS CORP,5810,Retail-Eating & Drinking Places,Shops
+TGT,0000027419,TARGET CORP,5331,Retail-Variety Stores,Shops
+TJX,0000109198,TJX COMPANIES INC /DE/,5651,Retail-Family Clothing Stores,Shops
+WMT,0000104169,Walmart Inc.,5331,Retail-Variety Stores,Shops
+YUM,0001041061,YUM BRANDS INC,5812,Retail-Eating  Places,Shops
+ATNI,0000879585,"ATN International, Inc.",4813,Telephone Communications (No Radiotelephone),Telcm
+CABO,0001632127,"Cable One, Inc.",4841,Cable & Other Pay Television Services,Telcm
+CHTR,0001091667,"CHARTER COMMUNICATIONS, INC. /MO/",4841,Cable & Other Pay Television Services,Telcm
+CMCSA,0001166691,COMCAST CORP,4841,Cable & Other Pay Television Services,Telcm
+LUMN,0000018926,"Lumen Technologies, Inc.",4813,Telephone Communications (No Radiotelephone),Telcm
+SIRI,0000908937,SIRIUS XM HOLDINGS INC.,4832,Radio Broadcasting Stations,Telcm
+T,0000732717,AT&T INC.,4813,Telephone Communications (No Radiotelephone),Telcm
+TMUS,0001283699,"T-Mobile US, Inc.",4812,Radiotelephone Communications,Telcm
+VZ,0000732712,VERIZON COMMUNICATIONS INC,4813,Telephone Communications (No Radiotelephone),Telcm
+AEE,0001002910,AMEREN CORP,4931,Electric & Other Services Combined,Utils
+AEP,0000004904,AMERICAN ELECTRIC POWER CO INC,4911,Electric Services,Utils
+D,0000715957,"DOMINION ENERGY, INC",4911,Electric Services,Utils
+DUK,0001326160,Duke Energy CORP,4931,Electric & Other Services Combined,Utils
+ED,0001047862,CONSOLIDATED EDISON INC,4931,Electric & Other Services Combined,Utils
+ETR,0000065984,ENTERGY CORP /DE/,4911,Electric Services,Utils
+EXC,0001109357,EXELON CORP,4931,Electric & Other Services Combined,Utils
+NEE,0000753308,NEXTERA ENERGY INC,4911,Electric Services,Utils
+PEG,0000788784,PUBLIC SERVICE ENTERPRISE GROUP INC,4931,Electric & Other Services Combined,Utils
+SO,0000092122,SOUTHERN CO,4911,Electric Services,Utils
+SRE,0001032208,SEMPRA,4932,Gas & Other Services Combined,Utils
+WEC,0000783325,"WEC ENERGY GROUP, INC.",4931,Electric & Other Services Combined,Utils
+XEL,0000072903,XCEL ENERGY INC,4931,Electric & Other Services Combined,Utils

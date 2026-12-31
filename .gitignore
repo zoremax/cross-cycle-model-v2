@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+*.log
+.tmp/
+
+# 大型原始数据缓存：可通过 src/scripts 中的公开数据脚本重建
+data/sec/
+data/sec_concept/
+
+# 与已解压 CSV 重复的压缩包
+data/*.zip
